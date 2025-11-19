@@ -8,4 +8,3 @@ if [ -n "$PID" ]; then
 else
   echo "No running application found."
 fi
-
