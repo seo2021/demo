@@ -3,7 +3,7 @@ version: 0.2
 phases:
   install:
     commands:
-      - echo "Install 단계: 별도 설치 없음"
+      - echo "Install 단계 별도 설치 없음"
   pre_build:
     commands:
       - echo "Pre-build 단계"
